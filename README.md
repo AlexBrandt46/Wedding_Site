@@ -96,7 +96,22 @@ export default defineConfig([
 ]);
 ```
 
-# TO-DO
+## AI
+
+### Updating Agent Skills
+
+1. Check for new skills:
+
+    ```shell
+    pnpx skills check
+    ```
+
+2. Update skills:
+
+    ```shell
+    pnpx skills update
+    ```
+
+## TO-DO
 
 1. See if `roboto` package can be removed
-2. 

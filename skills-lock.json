@@ -1,47 +1,52 @@
 {
-  "version": 1,
   "skills": {
     "material-ui-styling": {
-      "source": "mui/material-ui",
-      "sourceType": "github",
+      "commit": "be2fff4c6cfe902a3a95b77847f321eaf5b1f867",
+      "computedHash": "de001e8b94d49dc4e733fecbaf48dd0755821d04821326a9c069af29df5b0495",
       "skillPath": "skills/material-ui-styling/SKILL.md",
-      "computedHash": "3aee2bcb4c2ea1fcba3d97f7e43a3208bfc0d477f494d06dad22c1ec25c33ac3"
+      "source": "mui/material-ui",
+      "sourceType": "github"
     },
     "material-ui-theming": {
-      "source": "mui/material-ui",
-      "sourceType": "github",
+      "commit": "be2fff4c6cfe902a3a95b77847f321eaf5b1f867",
+      "computedHash": "2a469402c1c4b95866e4527eef5dc3389ab88bbc7f6585cac6698de91f2852a4",
       "skillPath": "skills/material-ui-theming/SKILL.md",
-      "computedHash": "06f09d0152bf43a8f64d170a67418e7f33ac265bc995e2fed47adb5bcc979a54"
+      "source": "mui/material-ui",
+      "sourceType": "github"
     },
     "pnpm": {
-      "source": "antfu/skills",
-      "sourceType": "github",
+      "computedHash": "47b91dd52f0034a7a4af935ef296a422f08a98c5c8c616e3e0eacafbf71de4e2",
       "skillPath": "skills/pnpm/SKILL.md",
-      "computedHash": "d1bd6f4fd38ff1ba33b857223c58a832d1cd5b488163ba0d389db449be472603"
+      "source": "antfu/skills",
+      "sourceType": "github"
     },
     "supabase": {
-      "source": "supabase/agent-skills",
-      "sourceType": "github",
+      "computedHash": "451123a772979b466e9aae499a90572855493b3d3e18dc21747477a7ea011d67",
       "skillPath": "skills/supabase/SKILL.md",
-      "computedHash": "17ee0fac5225bb5311e6b7ac9b35b4eb51535146444383a3047d21b191a4f240"
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
     },
     "supabase-postgres-best-practices": {
-      "source": "supabase/agent-skills",
-      "sourceType": "github",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
       "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
-      "computedHash": "e14e276241805c97dbcfe40dcbea1a3035269cc7293cac4b1832dda41a835e60"
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
     },
     "vite": {
-      "source": "antfu/skills",
-      "sourceType": "github",
+      "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+      "computedHash": "db9eea82d8bf6ce0f60a4a1d94a626c718df7d97160b5f1d5b150647e0c401b3",
       "skillPath": "skills/vite/SKILL.md",
-      "computedHash": "88ee465fd10f711efecc76e91e96accae2b229dda371614dcf219099c264a486"
+      "source": "antfu/skills",
+      "sourceType": "github"
     },
     "vitest": {
-      "source": "antfu/skills",
-      "sourceType": "github",
+      "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+      "computedHash": "bd95e41d66d76da9008893c9bc48c30f0a68f352cd2b00017767f5e4c129501d",
       "skillPath": "skills/vitest/SKILL.md",
-      "computedHash": "21af2b13d47d31f3094b61c0f41abc8d6a7eed0df3c9a4029ea671f6978b7209"
+      "source": "antfu/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
