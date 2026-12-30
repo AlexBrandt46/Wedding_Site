@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="../base.css" />
     <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="../theme.js"></script>
     <style type='text/css'>
         .coverage-summary .sorter {
             background-image: url(../sort-arrow-sprite.png);
@@ -18,21 +19,32 @@
     
 <body>
 <div class='wrapper'>
+    
     <div class='pad1'>
+        
+        <label class="theme-select quiet">
+            Theme
+            <select id="themeSelect" autocomplete="off">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="legacy">Legacy</option>
+            </select>
+        </label>
+
         <h1><a href="../index.html">All files</a> / <a href="index.html">utils</a> dateUtil.ts</h1>
         <div class='clearfix'>
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">96.29% </span>
+                <span class="strong">100% </span>
                 <span class="quiet">Statements</span>
-                <span class='fraction'>26/27</span>
+                <span class='fraction'>20/20</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">75% </span>
+                <span class="strong">100% </span>
                 <span class="quiet">Branches</span>
-                <span class='fraction'>3/4</span>
+                <span class='fraction'>2/2</span>
             </div>
         
             
@@ -44,9 +56,9 @@
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">96.29% </span>
+                <span class="strong">100% </span>
                 <span class="quiet">Lines</span>
-                <span class='fraction'>26/27</span>
+                <span class='fraction'>20/20</span>
             </div>
         
             
@@ -62,6 +74,7 @@
         </template>
     </div>
     <div class='status-line high'></div>
+    
     <pre><table class="coverage">
 <tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
 <a name='L2'></a><a href='#L2'>2</a>
@@ -113,25 +126,7 @@
 <a name='L48'></a><a href='#L48'>48</a>
 <a name='L49'></a><a href='#L49'>49</a>
 <a name='L50'></a><a href='#L50'>50</a>
-<a name='L51'></a><a href='#L51'>51</a>
-<a name='L52'></a><a href='#L52'>52</a>
-<a name='L53'></a><a href='#L53'>53</a>
-<a name='L54'></a><a href='#L54'>54</a>
-<a name='L55'></a><a href='#L55'>55</a>
-<a name='L56'></a><a href='#L56'>56</a>
-<a name='L57'></a><a href='#L57'>57</a>
-<a name='L58'></a><a href='#L58'>58</a>
-<a name='L59'></a><a href='#L59'>59</a>
-<a name='L60'></a><a href='#L60'>60</a>
-<a name='L61'></a><a href='#L61'>61</a>
-<a name='L62'></a><a href='#L62'>62</a>
-<a name='L63'></a><a href='#L63'>63</a>
-<a name='L64'></a><a href='#L64'>64</a>
-<a name='L65'></a><a href='#L65'>65</a>
-<a name='L66'></a><a href='#L66'>66</a>
-<a name='L67'></a><a href='#L67'>67</a>
-<a name='L68'></a><a href='#L68'>68</a>
-<a name='L69'></a><a href='#L69'>69</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<a name='L51'></a><a href='#L51'>51</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
@@ -141,8 +136,6 @@
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">3x</span>
@@ -158,29 +151,13 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-no">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-yes">1x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -210,8 +187,6 @@ const MINS_TO_HRS = SECS_TO_MINS * 60;
 const HRS_TO_DAYS = MINS_TO_HRS * 24;
 const DAYS_TO_WKS = HRS_TO_DAYS * 7;
 &nbsp;
-// TODO: Create unit tests for this function to verify that it is calculating the correct time difference
-// TODO: Clean this up
 export function getTimeDifference(date: Date, weddingDate: Date): Duration {
 	if (date &gt;= weddingDate) {
 		return {
@@ -226,40 +201,24 @@ export function getTimeDifference(date: Date, weddingDate: Date): Duration {
 		};
 	}
 &nbsp;
-	// Calculate difference in milliseconds
-	const diffInMs = weddingDate.getTime() - date.getTime();
-&nbsp;
-	// Convert to days (1000ms * 60s * 60m * 24h)
-	const actualDaysUntil = diffInMs / HRS_TO_DAYS; // There is a remainder with this
-	const wholeDaysUntil = Math.floor(actualDaysUntil);
-	const actualWeeksUntil = Math.floor(diffInMs / DAYS_TO_WKS);
-&nbsp;
-	const actualHoursUntil = diffInMs / MINS_TO_HRS;
-	const wholeHoursUntil = Math.floor(actualHoursUntil);
-&nbsp;
-	const actualMinutesUntil = diffInMs / SECS_TO_MINS;
-	const wholeMinutesUntil = Math.floor(actualMinutesUntil);
-	const minutes = wholeMinutesUntil % 60;
-&nbsp;
-	const secUntil = diffInMs / MS_TO_SECS;
-	const wholeSecUntil = Math.ceil(secUntil);
-	let secs = wholeSecUntil % 60;
-&nbsp;
-	<span class="missing-if-branch" title="if path not taken" >I</span>if (secs === 60) {
-<span class="cstat-no" title="statement not covered" >		secs = 0;</span>
-	}
-&nbsp;
-	const days = wholeDaysUntil % 7;
-	const hours = wholeHoursUntil % 24;
+	let remainingMs = weddingDate.getTime() - date.getTime();
+	const weeks = Math.floor(remainingMs / DAYS_TO_WKS);
+	remainingMs %= DAYS_TO_WKS;
+	const days = Math.floor(remainingMs / HRS_TO_DAYS);
+	remainingMs %= HRS_TO_DAYS;
+	const hours = Math.floor(remainingMs / MINS_TO_HRS);
+	remainingMs %= MINS_TO_HRS;
+	const minutes = Math.floor(remainingMs / SECS_TO_MINS);
+	const seconds = Math.ceil((remainingMs % SECS_TO_MINS) / MS_TO_SECS) % 60;
 &nbsp;
 	return {
 		years: -1,
 		months: -1,
-		weeks: actualWeeksUntil,
+		weeks,
 		days: days,
 		hours: hours,
 		minutes: minutes,
-		seconds: secs,
+		seconds,
 		milliseconds: -1,
 	};
 }
@@ -273,17 +232,14 @@ export function isDatePastRsvpDeadline(date: Date): boolean {
             </div><!-- /wrapper -->
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
-                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at 2026-08-13T04:29:08.657Z
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-30T21:48:38.803Z
             </div>
         <script src="../prettify.js"></script>
-        <script>
-            window.onload = function () {
-                prettyPrint();
-            };
-        </script>
         <script src="../sorter.js"></script>
         <script src="../block-navigation.js"></script>
+        <script src="../tooltip.js"></script>
+        <script src="../init.js"></script>
     </body>
 </html>
     

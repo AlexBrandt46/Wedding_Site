@@ -11,7 +11,8 @@
         "build": "tsc -b && pnpm optimize-images && vite build",
         "lint": "eslint .",
         "preview": "vite preview",
-        "test": "vitest"
+        "test": "vitest",
+        "generate-coverage": "vitest run --coverage"
     },
     "dependencies": {
         "@emotion/react": "^11.14.0",
