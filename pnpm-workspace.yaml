@@ -1,2 +1,4 @@
 allowBuilds:
   pnpm: true
+overrides:
+  "semver": "^6.3.2"
