@@ -48,3 +48,7 @@ export function getTimeDifference(date: Date, weddingDate: Date): Duration {
 export function isDatePastRsvpDeadline(date: Date): boolean {
 	return date > rsvpDeadline;
 }
+
+export function isDatePastWeddingDate(date: Date): boolean {
+	return date > weddingDate;
+}

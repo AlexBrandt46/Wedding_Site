@@ -1,6 +1,10 @@
 # CHANGELOG
 
-## 1.3.19 - 2026-08-15
+## 2.0.0 - 2026-12-30
+
+### Features
+
+- Disabled RSVP form
 
 ### Security
 

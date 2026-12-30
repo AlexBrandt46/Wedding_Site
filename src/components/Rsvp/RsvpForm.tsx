@@ -21,6 +21,7 @@ import type { ResendTemplateVar } from '../../types/ResendTemplateVar';
 import styles from './RsvpForm.module.css';
 import PageHeader from '../PageHeader';
 import pagePaperStyles from '../Main/Main.module.css';
+import { isDatePastWeddingDate } from '../../utils/dateUtil';
 
 const HtmlTooltip = styled(({ className, ...props }: TooltipProps) => (
 	<Tooltip {...props} classes={{ popper: className }} />
@@ -63,6 +64,8 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 		dietTextboxHidden,
 		dietDescription
 	);
+
+	const isWeddingDatePast = isDatePastWeddingDate(new Date());
 
 	useEffect(() => {
 		if (uidFromUrl && uidFromUrl !== '' && guest === undefined) {
@@ -190,15 +193,24 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 				</Snackbar>
 				<PageHeader title="Event RSVP" />
 				<RsvpAlert
-					alertMessage="Please RSVP by August 10th, 2026."
-					showPastDeadlineMessage={true}
+					alertMessage="The wedding date has passed. RSVP submission is no longer accepted."
 					useMarginBottom={true}
-				/>
-				<RsvpAlert
-					alertMessage="Please submit a separate RSVP for each guest in your party. You may use the same email address for each guest if needed."
 					showPastDeadlineMessage={false}
-					useMarginBottom={true}
 				/>
+				{!isWeddingDatePast && (
+					<RsvpAlert
+						alertMessage="Please RSVP by August 10th, 2026."
+						showPastDeadlineMessage={true}
+						useMarginBottom={true}
+					/>
+				)}
+				{!isWeddingDatePast && (
+					<RsvpAlert
+						alertMessage="Please submit a separate RSVP for each guest in your party. You may use the same email address for each guest if needed."
+						showPastDeadlineMessage={false}
+						useMarginBottom={true}
+					/>
+				)}
 				<form
 					style={{
 						display: 'flex',
@@ -218,12 +230,14 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							control={<Radio />}
 							label="Attending"
 							checked={attending !== null && attending}
+							disabled={isWeddingDatePast}
 						/>
 						<FormControlLabel
 							value="notAttending"
 							control={<Radio />}
 							label="Not Attending"
 							checked={attending !== null && !attending}
+							disabled={isWeddingDatePast}
 						/>
 					</RadioGroup>
 					<TextField
@@ -237,6 +251,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							setGuest({ ...guest!, firstName: e.target.value });
 							setFirstNameError('');
 						}}
+						disabled={isWeddingDatePast}
 					/>
 					<TextField
 						className={styles.rsvpInput}
@@ -249,6 +264,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							setGuest({ ...guest!, lastName: e.target.value });
 							setLastNameError('');
 						}}
+						disabled={isWeddingDatePast}
 					/>
 					<TextField
 						className={styles.rsvpInput}
@@ -262,6 +278,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							setGuest({ ...guest!, emailAddress: e.target.value });
 							setEmailError('');
 						}}
+						disabled={isWeddingDatePast}
 					/>
 					<TextField
 						className={styles.rsvpInput}
@@ -275,6 +292,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							setGuest({ ...guest, address: e.target.value });
 							setAddressError('');
 						}}
+						disabled={isWeddingDatePast}
 					/>
 					<FormControl>
 						<FormGroup>
@@ -285,6 +303,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 										name="diet"
 										checked={!dietTextboxHidden}
 										onChange={(e) => setDietTextboxHidden(!e.target.checked)}
+										disabled={isWeddingDatePast}
 									/>
 								}
 							></FormControlLabel>
@@ -292,7 +311,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 								className={styles.rsvpInput}
 								label="Please Specify"
 								required={!dietTextboxHidden}
-								disabled={dietTextboxHidden}
+								disabled={isWeddingDatePast || dietTextboxHidden}
 								sx={{ visibility: dietTextboxHidden ? 'hidden' : 'visible' }}
 								value={dietDescription}
 								helperText={dietDescriptionError}
@@ -307,6 +326,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 				</form>
 				<HtmlTooltip
 					title={
+						!isWeddingDatePast &&
 						formIncomplete && (
 							<Fragment>
 								The following information must still be provided before you can submit your RSVP:
@@ -334,7 +354,7 @@ export default function RsvpForm({ setTab: setTab, uid }: RsvpFormProps) {
 							variant="contained"
 							sx={{ marginTop: '1vh' }}
 							onClick={submitRsvp}
-							disabled={formIncomplete}
+							disabled={isWeddingDatePast || formIncomplete}
 						>
 							Submit RSVP
 						</Button>
