@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.3.19 - 2026-08-15
+
+### Security
+
+- Updated dependencies to resolve vulnerabilities
+
 ## 1.3.0 - 2026-08-15
 
 ### Features
